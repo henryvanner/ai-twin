@@ -20,10 +20,10 @@ def read_resumen():
     
   return content
 
-def read_fortalezas():
+def read_fortalezas_y_debilidades():
   content = ""
 
-  with open("src/fortalezas.txt", "r", encoding="utf-8") as f:
+  with open("src/fortalezas_y_debilidades.txt", "r", encoding="utf-8") as f:
     content = f.read()
 
   return content
