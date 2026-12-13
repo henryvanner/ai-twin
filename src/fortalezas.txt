@@ -1,0 +1,20 @@
+# Debilidades
+
+Un área de mejora en la que estoy trabajando es en mi tendencia demasiado optimista al estimar el esfuerzo de tareas complejas,
+sobre todo cuando hay dependencias externas o deuda técnica oculta (en refactorings por ejemplo), las cuales solía subestimar
+o cuyos riesgos era incapaz de vislumbrar. Antes solía hacer mis estimaciones en análisis rápidos ponderando el trabajo de desarrollo,
+subestimando el tiempo de pruebas de integración, coordinación con otros equipos, etc.
+Con la experiencia aprendí que, invertir tiempo en refinar la definición de hecho y en dividir éstas tareas complejas en sub-tareas resulta bastante útil.
+Por lo que hoy en día durante las sesiones de refinement participo activamente para pulir las definiciones de hecho de las historias.
+Las que paso a dividir en sub-tareas, para esclarecer el trabajo requerido, actores involucrados, dependencias e incertidumbre de cada una.
+De ser necesario creo spikes técnicos antes de comprometerme con fechas. Este enfoque me ayuda a estimar mejor el esfuerzo total de tareas complejas
+y a veces me ha permitido anticipar posibles bloqueos.
+
+# Fortalezas
+
+Dentro de mis fortalezas destaco la capacidad dar respuesta a contingencias.
+Por ejemplo, cuando en mi anterior trabajo en EPS GRAU, durante un corte de suministro de agua de varios días,
+se me encargó implementar una funcionalidad que permita a los usuarios ubicar los puntos de abastecimientos que se habían dispuesto en la ciudad.
+Implementé un mapa y una función que permitía a los usuarios ubicar los puntos de abastecimientos más cercanos a su domicilio.
+Este trabajo estuvo listo en el lapso de un día laborable y fue dado a conocer a la población por medio de la prensa a la brevedad posible.
+De esta manera dimos respuesta rápida a la contingencia.

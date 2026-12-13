@@ -1,0 +1,49 @@
+Algunos retos que he enfrentado en mi carrera profesional son:
+
+# 1. Mapa de cisternas móviles para abastecimiento de agua potable.
+
+Esto ocurrió cuando trabajaba para EPS GRAU.
+
+## Situación
+
+Debido a un corte del suministro de agua de varios días en todo el distrito de Piura se dispusieron cisternas en puntos claves de la ciudad para el abastecimiento de agua potable a los ciudadanos.
+
+## Tarea
+
+Se me encargó dotar a la brevedad posible al sistema de una funcionalidad para que los ciudadanos puedan ubicar la cisterna más cercana a su vivienda.
+
+## Acción
+
+Tomé los datos de las cisternas (ubicación geográfica, placa, conductor, número de teléfono, etc) y los volqué en una tabla de BD, que presenté como un mapa en el que los usuarios podían ver las cisternas y sus datos.
+Añadí además una interfaz para que los ciudadanos puedan ubicar las cisterna más cercanas a su domicilio ingresando su número de suministro.
+Finalmente habilité el acceso a dicha funcionalidad y al mapa a los usuarios sin previo registro o autenticación.
+
+## Resultado
+
+La funcionalidad estuvo lista en un día laborable y se dio conocimiento a la población a través de los medios de comunicación a la brevedad.
+De esta manera dimos una respuesta rápida a la situación de urgencia atravesaba la ciudad de Piura.
+
+# 2. Eliminación de bloqueos de tareas paralizadas
+
+Esto ocurrió cuando trabajaba para Keller Williams.
+
+## Situación
+
+La compañía debía mejorar la accesibilidad de su sitio web público hasta antes de una fecha límite.
+Se organizó un esfuerzo en conjunto donde todos los desarrolladores debían priorizar estas tareas que podían asignarse de manera libre.
+Se identificaron tareas paralizadas que representaban un riesgo para cumplir con la fecha límite.
+
+## Tarea
+
+Me ofrecí a tomar a cargo las tareas paralizadas.
+
+## Acción
+
+Empecé leyendo la descripción de cada tarea y el historia de mensajes, para luego ponerme en contacto con la última persona encargada y recabar información.
+Esto algunas veces me llevó a ponerme en contacto con otras personas de otros roles para recabar más información para completar el panorama.
+En ocasiones las tareas estaban paralizadas por falta de información o detalles que se había omitido, otras, por conversaciones que no se habían dado o no se concluyeron.
+En ambos casos yo me encargué de ponerme o poner en contacto a las personas adecuadas para conseguir la información faltante o que se reanunden o den las conversaciones necesarias.
+
+## Resultado
+
+Las tareas paralizadas se llevaron a término y se cumplió con el objetivo antes de la fecha límite.
