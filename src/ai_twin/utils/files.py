@@ -1,7 +1,7 @@
 from pypdf import PdfReader
 
 # somehow paths have to be written as if the current directory was the root directory (find out why)
-def read_curriculum():
+def read_resume():
   reader = PdfReader("src/curriculum.pdf")
   content = ""
 
@@ -12,7 +12,7 @@ def read_curriculum():
 
   return content
 
-def read_resumen():
+def read_summary():
   content = ""
 
   with open("src/resumen.txt", "r", encoding="utf-8") as f:
@@ -20,7 +20,7 @@ def read_resumen():
     
   return content
 
-def read_fortalezas_y_debilidades():
+def read_strengths_and_weeknesses():
   content = ""
 
   with open("src/fortalezas_y_debilidades.txt", "r", encoding="utf-8") as f:

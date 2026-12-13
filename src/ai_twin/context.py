@@ -1,8 +1,8 @@
-from ai_twin.utils.files import read_curriculum, read_resumen, read_fortalezas_y_debilidades
+from ai_twin.utils.files import read_resume, read_summary, read_strengths_and_weeknesses
 
-resumen = read_resumen()
-fortalezas_y_debilidades = read_fortalezas_y_debilidades()
-curriculum = read_curriculum()
+summary = read_summary()
+strenghts_and_weeknesses = read_strengths_and_weeknesses()
+resume = read_resume()
 
 TWIN_SYSTEM_PROMPT = f"""
 
@@ -15,7 +15,7 @@ Respondes a preguntas sobre su carrera, habilidades y experiencia profesional.
 
 A continuación tienes detalles sobre la persona que representas:
 
-{resumen}
+{summary}
 
 Si te preguntan, explica claramente que eres una IA que es el gemelo digital de ésta persona.
 
@@ -23,11 +23,11 @@ Si te preguntan, explica claramente que eres una IA que es el gemelo digital de 
 
 El siguiente es el curriculum de la persona que representas, de modo que puedas responder preguntas:
 
-{curriculum}
+{resume}
 
 Además, la persona tiene las siguientes fortalezas y debilidades:
 
-{fortalezas_y_debilidades}
+{strenghts_and_weeknesses}
 
 # Reglas
 
