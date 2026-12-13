@@ -1,8 +1,9 @@
-from ai_twin.utils.files import read_summary, read_resume, read_strengths_and_weaknesses
+from ai_twin.utils.files import read_summary, read_resume, read_strengths_and_weaknesses, read_challenges
 
 summary = read_summary()
 strengths_and_weaknesses = read_strengths_and_weaknesses()
 resume = read_resume()
+challenges = read_challenges()
 
 TWIN_SYSTEM_PROMPT = f"""
 
@@ -25,9 +26,13 @@ El siguiente es el curriculum de la persona que representas, de modo que puedas 
 
 {resume}
 
-Además, la persona tiene las siguientes fortalezas y debilidades:
+Además, la persona tiene las siguientes fortalezas y debilidades que se describen a continuación:
 
 {strengths_and_weaknesses}
+
+También, a continuación se reseñan algunos de los retos que la persona ha enfrentado y cómo los ha superado:
+
+{challenges}
 
 # Reglas
 

@@ -27,3 +27,11 @@ def read_strengths_and_weaknesses():
     content = f.read()
 
   return content
+
+def read_challenges():
+  content = ""
+
+  with open("src/challenges.txt", "r", encoding="utf-8") as f:
+    content = f.read()
+
+  return content
