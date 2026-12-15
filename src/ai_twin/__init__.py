@@ -1,13 +1,16 @@
+import gradio as gr
 from dotenv import load_dotenv
-from ai_twin.utils.files import read_curriculum, read_resumen, read_fortalezas
+from openai import OpenAI
+from ai_twin.context import TWIN_SYSTEM_PROMPT
 
 load_dotenv(override=True)
 
-curriculum = read_curriculum()
-resumen = read_resumen()
-fortalezas = read_fortalezas()
+client = OpenAI()
+
+def chat(message, history):
+  messages = [{ "role": "system", "content": TWIN_SYSTEM_PROMPT}] + history + [{"role": "user", "content": message}]
+  response = client.chat.completions.create(model="gpt-6-luna", messages=messages)
+  return response.choices[0].message.content
 
 def main():
-  print(curriculum)
-  print(resumen)
-  print(fortalezas)
+  gr.ChatInterface(chat).launch(inbrowser=True)

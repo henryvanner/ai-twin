@@ -1,8 +1,8 @@
 from pypdf import PdfReader
 
 # somehow paths have to be written as if the current directory was the root directory (find out why)
-def read_curriculum():
-  reader = PdfReader("src/curriculum.pdf")
+def read_resume():
+  reader = PdfReader("src/resume.pdf")
   content = ""
 
   for page in reader.pages:
@@ -12,18 +12,26 @@ def read_curriculum():
 
   return content
 
-def read_resumen():
+def read_summary():
   content = ""
 
-  with open("src/resumen.txt", "r", encoding="utf-8") as f:
+  with open("src/summary.txt", "r", encoding="utf-8") as f:
     content = f.read()
     
   return content
 
-def read_fortalezas():
+def read_strengths_and_weaknesses():
   content = ""
 
-  with open("src/fortalezas.txt", "r", encoding="utf-8") as f:
+  with open("src/strengths_and_weaknesses.txt", "r", encoding="utf-8") as f:
+    content = f.read()
+
+  return content
+
+def read_challenges():
+  content = ""
+
+  with open("src/challenges.txt", "r", encoding="utf-8") as f:
     content = f.read()
 
   return content
