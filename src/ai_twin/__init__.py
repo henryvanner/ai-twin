@@ -9,7 +9,7 @@ load_dotenv(override=True)
 
 client = OpenAI()
 
-def chat(message, history):
+async def chat(message, history):
   prompt_message = [{ "role": "system", "content": TWIN_SYSTEM_PROMPT }]
   visitor_message = [{ "role": "user", "content": message }]
 
@@ -22,7 +22,7 @@ def chat(message, history):
 
     for tool_call in response_message.tool_calls:
       email = json.loads(tool_call.function.arguments).get("email") # here we're counting on only having one tool
-      record_visitor_email_tool(email)
+      await record_visitor_email_tool(email)
       messages.append({ "role": "tool", "content": "Dirección de correo electrónico guardada", "tool_call_id": tool_call.id })
     
     response = client.chat.completions.create(model="gpt-6-luna", messages=messages, tools=tools, reasoning_effort="none")
